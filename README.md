@@ -1,5 +1,4 @@
-# CVE-2026-25755: jsPDF PDF Object Injection
-
+# CVE-2026-25755 Sandbox Bypassed jsPDF Flaw to Object Injection
 ## Overview
 A critical PDF Object Injection vulnerability (CVE-2026-25755) was discovered in jsPDF, a widely-used JavaScript library for generating PDF documents in client-side applications. The vulnerability exists in the `addJS()` function, allowing attackers to inject arbitrary PDF objects and bypass AcroJS sandbox restrictions through improper input sanitization.
 
